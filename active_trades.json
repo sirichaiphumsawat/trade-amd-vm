@@ -1,21 +1,5 @@
 [
   {
-    "signature": "AMD-2026-12-03-52,829.87",
-    "strategy": "AMD",
-    "direction": "LONG",
-    "entry": 53507.92,
-    "sl": 52961.43,
-    "tp1": 54871.16,
-    "tp2": 55834.31,
-    "tp3": 56604.83,
-    "sent_at": "2026-12-03T10:31:15Z",
-    "last_check": "2026-12-03T10:36:21Z",
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "sl_hit": false
-  },
-  {
     "signature": "AMD-2026-12-03-52,200.00",
     "strategy": "AMD",
     "direction": "LONG",
@@ -25,7 +9,7 @@
     "tp2": 59224.06,
     "tp3": 61299.08,
     "sent_at": "2026-12-03T10:36:21Z",
-    "last_check": "2026-12-03T10:36:21Z",
+    "last_check": "2026-12-03T10:41:08Z",
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
