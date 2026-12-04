@@ -1,18 +1,1 @@
-[
-  {
-    "signature": "AMD-2026-12-04-50,111.00",
-    "strategy": "AMD",
-    "direction": "LONG",
-    "entry": 51244.56,
-    "sl": 50241.35,
-    "tp1": 53917.09,
-    "tp2": 56180.16,
-    "tp3": 57990.62,
-    "sent_at": "2026-12-04T08:46:14Z",
-    "last_check": "2026-12-04T17:56:17Z",
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "sl_hit": false
-  }
-]
+[]
