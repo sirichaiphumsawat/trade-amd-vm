@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "signature": "VM-12/08 08:17 UTC",
+    "strategy": "VM",
+    "direction": "LONG",
+    "entry": 47708.3,
+    "sl": 47461.34,
+    "tp1": 49352.58,
+    "tp2": 50495.65,
+    "tp3": 51410.11,
+    "sent_at": "2026-12-08T08:21:22Z",
+    "last_check": "2026-12-08T08:21:22Z",
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "sl_hit": false
+  }
+]
