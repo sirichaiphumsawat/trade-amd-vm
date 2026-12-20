@@ -1,17 +1,5 @@
 [
   {
-    "ts": "2026-09-21T05:24:04Z",
-    "strategy": "VM",
-    "direction": "LONG",
-    "entry": 81512.82,
-    "sl": 81400.02,
-    "tp1": 82793.52,
-    "tp2": 83663.17,
-    "tp3": 84358.89,
-    "fib_leg": 347.86,
-    "signature": "VM-09/21 05:23 UTC"
-  },
-  {
     "ts": "2026-09-21T06:46:50Z",
     "strategy": "VM",
     "direction": "LONG",
@@ -7162,5 +7150,17 @@
     "tp3": 49303.42,
     "fib_leg": 273.8,
     "signature": "VM-12/19 21:07 UTC"
+  },
+  {
+    "ts": "2026-12-20T06:01:32Z",
+    "strategy": "VM",
+    "direction": "LONG",
+    "entry": 46489.48,
+    "sl": 46281.99,
+    "tp1": 47376.72,
+    "tp2": 47981.52,
+    "tp3": 48465.36,
+    "fib_leg": 241.92,
+    "signature": "VM-12/20 05:58 UTC"
   }
 ]
