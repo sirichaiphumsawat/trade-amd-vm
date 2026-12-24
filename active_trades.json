@@ -9,9 +9,9 @@
     "tp2": 49074.4,
     "tp3": 49717.4,
     "sent_at": "2026-12-24T01:21:12Z",
-    "last_check": "2026-12-24T14:51:18Z",
+    "last_check": "2026-12-24T14:56:28Z",
     "tp1_hit": true,
-    "tp2_hit": false,
+    "tp2_hit": true,
     "tp3_hit": false,
     "sl_hit": false
   }
