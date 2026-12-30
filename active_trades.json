@@ -1,21 +1,5 @@
 [
   {
-    "signature": "VM-12/30 14:43 UTC",
-    "strategy": "VM",
-    "direction": "LONG",
-    "entry": 48979.7,
-    "sl": 48592.94,
-    "tp1": 50322.69,
-    "tp2": 51352.89,
-    "tp3": 52177.05,
-    "sent_at": "2026-12-30T14:46:25Z",
-    "last_check": "2026-12-30T17:01:23Z",
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "tp3_hit": false,
-    "sl_hit": false
-  },
-  {
     "signature": "AMD-2026-12-30-49,249.99",
     "strategy": "AMD",
     "direction": "SHORT",
@@ -25,7 +9,7 @@
     "tp2": 47131.14,
     "tp3": 46519.3,
     "sent_at": "2026-12-30T15:51:36Z",
-    "last_check": "2026-12-30T17:01:23Z",
+    "last_check": "2026-12-30T17:06:50Z",
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
